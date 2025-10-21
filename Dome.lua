@@ -62,5 +62,3 @@ local Section = Tab:NewSection("Setting Menu")
 Section:NewKeybind("Keybind Menu", "Keybind to open/close Menu", Enum.KeyCode.Home, function()
 	Library:ToggleUI()
 end)
-
-
